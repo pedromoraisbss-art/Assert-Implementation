@@ -27,8 +27,3 @@ void AssertErrCustom(double &args_expr, std::string &&error_handle){
     ASSERT_ASSERT(args_expr, error_handle);
 }
 #endif
-
-int main(){
-    assert(1);
-    return 0;
-}
