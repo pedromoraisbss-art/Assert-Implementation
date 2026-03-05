@@ -1,6 +1,5 @@
 #include <iostream>
 #include <type_traits>
-#include <functional>
 
 #define DDEBUG
 #ifdef DDEBUG
