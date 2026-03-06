@@ -17,12 +17,11 @@
     if (!std::is_integral<Type_name>()) { ASSERT_ASSERT (args_expr, "error[type_name -> correct use: integral argument]");}
         
 template<class TypeExpr>
-int assert(TypeExpr x){
+void assert(TypeExpr x){
     ASSERT_ASSERT_(TypeExpr, x);
-    return x;
 }
 
-void AssertErrCustom(double &args_expr, std::string &&error_handle){
+void AssertErrCustom(int  &args_expr, std::string &&error_handle){
     ASSERT_ASSERT(args_expr, error_handle);
 }
 #endif
