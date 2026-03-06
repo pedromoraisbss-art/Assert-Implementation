@@ -21,7 +21,8 @@ void assert(TypeExpr x){
     ASSERT_ASSERT_(TypeExpr, x);
 }
 
-void AssertErrCustom(int  &args_expr, std::string &&error_handle){
+int AssertErrCustom(int  &&args_expr, std::string &&error_handle){
     ASSERT_ASSERT(args_expr, error_handle);
+    return args_expr;
 }
 #endif
